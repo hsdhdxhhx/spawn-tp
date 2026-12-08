@@ -1,0 +1,39 @@
+name: SpawnTP
+version: '${version}'
+main: io.github.hsdhdxhhx.spawntp.SpawnTPPlugin
+api-version: '1.21'
+description: Configurable spawn teleportation plugin with warmup and cooldown support.
+author: hsdhdxhhx
+
+commands:
+  setspawn:
+    description: Set the server spawn point to your current location.
+    usage: /setspawn
+    permission: spawntp.setspawn
+  spawn:
+    description: Teleport to the server spawn point.
+    usage: /spawn [player]
+  spawntp:
+    description: Admin commands for SpawnTP.
+    usage: /spawntp reload
+    permission: spawntp.admin
+
+permissions:
+  spawntp.setspawn:
+    description: Allows setting the server spawn location.
+    default: op
+  spawntp.spawn:
+    description: Allows teleporting to spawn.
+    default: true
+  spawntp.spawn.others:
+    description: Allows teleporting other players to spawn.
+    default: op
+  spawntp.admin:
+    description: Allows reloading SpawnTP configuration.
+    default: op
+  spawntp.bypass.warmup:
+    description: Bypasses the spawn teleport warmup timer.
+    default: op
+  spawntp.bypass.cooldown:
+    description: Bypasses the spawn teleport cooldown.
+    default: op
